@@ -1,0 +1,124 @@
+==================================================================
+Initializing in-memory SQLite database for validation...
+Schema created and 50 records loaded successfully into SQLite database!
+
+QUERY 1: Attrition Rate by Department
+------------------------------------------------------------------
+department         | total_employees    | attrited_count     | attrition_rate_pct
+---------------------------------------------------------------------------------
+IT                 | 12                 | 4                  | 33.33             
+Sales              | 10                 | 3                  | 30.00             
+Operations         | 10                 | 3                  | 30.00             
+Finance            | 10                 | 3                  | 30.00             
+HR                 | 8                  | 2                  | 25.00             
+==================================================================
+
+QUERY 2: Salary Analysis by Department and Job Role
+------------------------------------------------------------------
+department         | job_role           | employee_count     | avg_salary         | min_salary         | max_salary         | salary_range      
+------------------------------------------------------------------------------------------------------------------------------------------------
+Finance            | Finance Director   | 1                  | 105000.00          | 105000.00          | 105000.00          | 0.00              
+Finance            | Finance Manager    | 1                  | 88000.00           | 88000.00           | 88000.00           | 0.00              
+Finance            | Senior Analyst     | 1                  | 82000.00           | 82000.00           | 82000.00           | 0.00              
+Finance            | Financial Analyst  | 3                  | 72666.67           | 70000.00           | 76000.00           | 6000.00           
+Finance            | Accountant         | 3                  | 56333.33           | 55000.00           | 58000.00           | 3000.00           
+Finance            | Junior Accountant  | 1                  | 45000.00           | 45000.00           | 45000.00           | 0.00              
+HR                 | HR Director        | 1                  | 92000.00           | 92000.00           | 92000.00           | 0.00              
+HR                 | Training Manager   | 1                  | 72000.00           | 72000.00           | 72000.00           | 0.00              
+HR                 | HR Specialist      | 3                  | 56666.67           | 55000.00           | 58000.00           | 3000.00           
+HR                 | HR Analyst         | 1                  | 54000.00           | 54000.00           | 54000.00           | 0.00              
+HR                 | Recruiter          | 2                  | 49000.00           | 48000.00           | 50000.00           | 2000.00           
+IT                 | IT Manager         | 2                  | 96500.00           | 95000.00           | 98000.00           | 3000.00           
+IT                 | DevOps Engineer    | 1                  | 80000.00           | 80000.00           | 80000.00           | 0.00              
+IT                 | Software Developer | 5                  | 71000.00           | 67000.00           | 75000.00           | 8000.00           
+IT                 | Data Analyst       | 2                  | 66500.00           | 65000.00           | 68000.00           | 3000.00           
+IT                 | QA Engineer        | 2                  | 59000.00           | 58000.00           | 60000.00           | 2000.00           
+Operations         | Operations Director | 1                  | 96000.00           | 96000.00           | 96000.00           | 0.00              
+Operations         | Supply Chain Manager | 2                  | 77000.00           | 76000.00           | 78000.00           | 2000.00           
+Operations         | Operations Analyst | 3                  | 52000.00           | 50000.00           | 54000.00           | 4000.00           
+Operations         | Logistics Coordinator | 2                  | 50000.00           | 48000.00           | 52000.00           | 4000.00           
+Operations         | Operations Associate | 2                  | 43000.00           | 42000.00           | 44000.00           | 2000.00           
+Sales              | Sales Manager      | 2                  | 86500.00           | 85000.00           | 88000.00           | 3000.00           
+Sales              | Account Executive  | 2                  | 80000.00           | 78000.00           | 82000.00           | 4000.00           
+Sales              | Sales Representative | 4                  | 51250.00           | 48000.00           | 55000.00           | 7000.00           
+Sales              | Sales Associate    | 2                  | 43500.00           | 42000.00           | 45000.00           | 3000.00           
+==================================================================
+
+QUERY 3: Headcount Trend by Hiring Year
+------------------------------------------------------------------
+hire_year          | employees_hired    | cumulative_headcount
+--------------------------------------------------------------
+2018               | 12                 | 12                
+2019               | 13                 | 25                
+2020               | 11                 | 36                
+2021               | 7                  | 43                
+2022               | 5                  | 48                
+2023               | 2                  | 50                
+==================================================================
+
+QUERY 4: Top 5 Exit Reasons
+------------------------------------------------------------------
+exit_reason        | exit_count         | pct_of_total_exits | most_common_exit_type
+------------------------------------------------------------------------------------
+Better Opportunity | 3                  | 20.00              | Voluntary         
+Low Compensation   | 3                  | 20.00              | Voluntary         
+Work-Life Balance  | 3                  | 20.00              | Voluntary         
+Career Growth      | 2                  | 13.33              | Voluntary         
+Management Issues  | 2                  | 13.33              | Involuntary       
+==================================================================
+
+QUERY 5: Gender-wise Attrition Breakdown
+------------------------------------------------------------------
+gender             | total_employees    | attrited_count     | active_count       | attrition_rate_pct
+------------------------------------------------------------------------------------------------------
+Male               | 25                 | 8                  | 17                 | 32.00             
+Female             | 25                 | 7                  | 18                 | 28.00             
+==================================================================
+
+QUERY 6: At-Risk Employees
+------------------------------------------------------------------
+emp_id             | name               | department         | job_role           | salary             | avg_dept_salary    | salary_gap         | hire_date          | tenure_years      
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+39                 | Fatima Ali         | Finance            | Accountant         | 56000.00           | 76714.29           | 20714.29           | 2020-09-14         | 0.00              
+35                 | Lauren Phillips    | Finance            | Accountant         | 58000.00           | 76714.29           | 18714.29           | 2021-02-23         | 0.00              
+4                  | Priya Sharma       | Sales              | Sales Representative | 48000.00           | 65714.29           | 17714.29           | 2020-02-10         | 0.00              
+8                  | Ananya Patel       | Sales              | Sales Representative | 50000.00           | 65714.29           | 15714.29           | 2021-04-12         | 0.00              
+27                 | Deepika Nair       | HR                 | Recruiter          | 48000.00           | 63666.67           | 15666.67           | 2021-07-19         | 0.00              
+44                 | Angela Robinson    | Operations         | Operations Analyst | 50000.00           | 65428.57           | 15428.57           | 2021-08-16         | 0.00              
+2                  | Emily Carter       | Sales              | Sales Representative | 52000.00           | 65714.29           | 13714.29           | 2019-07-22         | 0.00              
+42                 | Michelle Torres    | Operations         | Operations Analyst | 52000.00           | 65428.57           | 13428.57           | 2020-03-22         | 0.00              
+47                 | Gregory Hall       | Operations         | Logistics Coordinator | 52000.00           | 65428.57           | 13428.57           | 2019-06-25         | 0.00              
+48                 | Diana Murphy       | Operations         | Operations Analyst | 54000.00           | 65428.57           | 11428.57           | 2020-07-13         | 0.00              
+18                 | Amanda Clark       | IT                 | Data Analyst       | 65000.00           | 75750.00           | 10750.00           | 2020-11-25         | 0.00              
+5                  | Michael Brown      | Sales              | Sales Representative | 55000.00           | 65714.29           | 10714.29           | 2019-05-18         | 0.00              
+22                 | Sophia Turner      | IT                 | Software Developer | 67000.00           | 75750.00           | 8750.00            | 2023-02-13         | 0.00              
+24                 | Carlos Rodriguez   | HR                 | HR Specialist      | 55000.00           | 63666.67           | 8666.67            | 2019-06-17         | 0.00              
+14                 | Nicole White       | IT                 | Data Analyst       | 68000.00           | 75750.00           | 7750.00            | 2019-03-10         | 0.00              
+30                 | Omar Hassan        | HR                 | HR Specialist      | 57000.00           | 63666.67           | 6666.67            | 2020-01-06         | 0.00              
+15                 | Kevin Park         | IT                 | Software Developer | 70000.00           | 75750.00           | 5750.00            | 2021-01-18         | 0.00              
+26                 | Brian Thompson     | HR                 | HR Specialist      | 58000.00           | 63666.67           | 5666.67            | 2019-02-28         | 0.00              
+20                 | Maria Garcia       | IT                 | Software Developer | 71000.00           | 75750.00           | 4750.00            | 2021-09-14         | 0.00              
+32                 | Steven Wright      | Finance            | Financial Analyst  | 72000.00           | 76714.29           | 4714.29            | 2019-08-19         | 0.00              
+12                 | Jessica Martinez   | IT                 | Software Developer | 72000.00           | 75750.00           | 3750.00            | 2020-06-15         | 0.00              
+34                 | Christopher Allen  | Finance            | Financial Analyst  | 76000.00           | 76714.29           | 714.29             | 2018-12-07         | 0.00              
+==================================================================
+
+QUERY 7: Department Performance vs Attrition
+------------------------------------------------------------------
+department         | total_employees    | avg_performance_rating | attrited_count     | attrition_rate_pct | avg_attrited_rating | avg_active_rating 
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+IT                 | 12                 | 3.66               | 4                  | 33.33              | 2.77               | 4.10              
+Sales              | 10                 | 3.66               | 3                  | 30.00              | 2.70               | 4.07              
+Operations         | 10                 | 3.56               | 3                  | 30.00              | 2.60               | 3.98              
+Finance            | 10                 | 3.76               | 3                  | 30.00              | 2.87               | 4.14              
+HR                 | 8                  | 3.66               | 2                  | 25.00              | 2.67               | 3.99              
+==================================================================
+
+QUERY 8: Year-over-Year Attrition Comparison
+------------------------------------------------------------------
+exit_year          | attrition_count    | prev_year_count    | year_over_year_change | yoy_change_pct    
+---------------------------------------------------------------------------------------------------------
+2022               | 3                  | NULL               | NULL               | NULL              
+2023               | 8                  | 3                  | 5                  | 166.67            
+2024               | 4                  | 8                  | -4                 | -50.00            
+==================================================================

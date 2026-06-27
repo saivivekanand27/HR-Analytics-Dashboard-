@@ -1,0 +1,51 @@
+emp_id,name,age,gender,department,job_role,salary,hire_date,exit_date,attrition_reason,status,performance_rating
+1,Rajesh Kumar,35,Male,Sales,Sales Manager,85000,2018-03-15,,,Active,4.3
+2,Emily Carter,28,Female,Sales,Sales Representative,52000,2019-07-22,,,Active,3.8
+3,James Wilson,42,Male,Sales,Account Executive,78000,2018-11-01,2023-06-15,Better Opportunity,Attrited,3.5
+4,Priya Sharma,31,Female,Sales,Sales Representative,48000,2020-02-10,,,Active,4.0
+5,Michael Brown,38,Male,Sales,Sales Representative,55000,2019-05-18,,,Active,3.6
+6,Sarah Johnson,26,Female,Sales,Sales Associate,42000,2022-01-09,2023-09-30,Work-Life Balance,Attrited,3.2
+7,David Lee,45,Male,Sales,Account Executive,82000,2018-06-20,,,Active,4.5
+8,Ananya Patel,29,Female,Sales,Sales Representative,50000,2021-04-12,,,Active,3.9
+9,Robert Taylor,33,Male,Sales,Sales Associate,45000,2020-08-03,2022-12-01,Low Compensation,Attrited,2.8
+10,Lisa Anderson,37,Female,Sales,Sales Manager,88000,2019-01-14,,,Active,4.4
+11,Chen Wei,40,Male,IT,IT Manager,95000,2018-02-01,,,Active,4.6
+12,Jessica Martinez,27,Female,IT,Software Developer,72000,2020-06-15,,,Active,4.0
+13,Arjun Reddy,32,Male,IT,Software Developer,75000,2019-09-22,2022-08-15,Career Growth,Attrited,3.4
+14,Nicole White,35,Female,IT,Data Analyst,68000,2019-03-10,,,Active,3.9
+15,Kevin Park,29,Male,IT,Software Developer,70000,2021-01-18,,,Active,4.2
+16,Samantha Davis,25,Female,IT,QA Engineer,58000,2022-05-07,2024-01-20,Relocation,Attrited,3.1
+17,Vikram Singh,44,Male,IT,IT Manager,98000,2018-08-12,,,Active,4.7
+18,Amanda Clark,30,Female,IT,Data Analyst,65000,2020-11-25,,,Active,3.8
+19,Thomas Harris,36,Male,IT,DevOps Engineer,80000,2019-07-08,2023-03-10,Better Opportunity,Attrited,3.6
+20,Maria Garcia,28,Female,IT,Software Developer,71000,2021-09-14,,,Active,4.1
+21,Daniel Kim,31,Male,IT,QA Engineer,60000,2020-04-20,2023-11-05,Management Issues,Attrited,2.9
+22,Sophia Turner,26,Female,IT,Software Developer,67000,2023-02-13,,,Active,3.7
+23,Patricia Moore,48,Female,HR,HR Director,92000,2018-01-10,,,Active,4.5
+24,Carlos Rodriguez,34,Male,HR,HR Specialist,55000,2019-06-17,,,Active,3.7
+25,Aisha Khan,30,Female,HR,Recruiter,50000,2020-10-05,2023-04-22,Low Compensation,Attrited,3.3
+26,Brian Thompson,39,Male,HR,HR Specialist,58000,2019-02-28,,,Active,3.9
+27,Deepika Nair,27,Female,HR,Recruiter,48000,2021-07-19,,,Active,3.6
+28,William Jackson,43,Male,HR,Training Manager,72000,2018-09-03,,,Active,4.2
+29,Rachel Green,32,Female,HR,HR Analyst,54000,2022-03-21,2024-02-14,Work-Life Balance,Attrited,3.0
+30,Omar Hassan,36,Male,HR,HR Specialist,57000,2020-01-06,,,Active,3.8
+31,Margaret Chen,50,Female,Finance,Finance Director,105000,2018-04-02,,,Active,4.8
+32,Steven Wright,38,Male,Finance,Financial Analyst,72000,2019-08-19,,,Active,4.0
+33,Neha Gupta,29,Female,Finance,Accountant,55000,2020-05-11,2023-07-30,Career Growth,Attrited,3.2
+34,Christopher Allen,41,Male,Finance,Financial Analyst,76000,2018-12-07,,,Active,4.1
+35,Lauren Phillips,33,Female,Finance,Accountant,58000,2021-02-23,,,Active,3.7
+36,Rahul Mehta,37,Male,Finance,Finance Manager,88000,2019-04-15,,,Active,4.4
+37,Jennifer Scott,26,Female,Finance,Junior Accountant,45000,2022-08-30,2024-03-15,Low Compensation,Attrited,2.9
+38,Alexander King,44,Male,Finance,Senior Analyst,82000,2018-07-22,,,Active,4.3
+39,Fatima Ali,31,Female,Finance,Accountant,56000,2020-09-14,,,Active,3.8
+40,Nathan Brooks,35,Male,Finance,Financial Analyst,70000,2021-06-08,2023-01-20,Better Opportunity,Attrited,3.5
+41,Richard Evans,47,Male,Operations,Operations Director,96000,2018-05-14,,,Active,4.6
+42,Michelle Torres,30,Female,Operations,Operations Analyst,52000,2020-03-22,,,Active,3.9
+43,Suresh Iyer,36,Male,Operations,Logistics Coordinator,48000,2019-11-08,2022-05-17,Relocation,Attrited,3.3
+44,Angela Robinson,28,Female,Operations,Operations Analyst,50000,2021-08-16,,,Active,3.7
+45,Mark Phillips,42,Male,Operations,Supply Chain Manager,78000,2018-10-29,,,Active,4.3
+46,Kavita Joshi,25,Female,Operations,Operations Associate,42000,2023-01-09,2024-04-10,Management Issues,Attrited,2.7
+47,Gregory Hall,39,Male,Operations,Logistics Coordinator,52000,2019-06-25,,,Active,3.8
+48,Diana Murphy,34,Female,Operations,Operations Analyst,54000,2020-07-13,,,Active,4.0
+49,Amit Verma,31,Male,Operations,Operations Associate,44000,2022-04-18,2023-08-25,Work-Life Balance,Attrited,3.1
+50,Sandra Cooper,40,Female,Operations,Supply Chain Manager,76000,2019-01-30,,,Active,4.2
